@@ -1,7 +1,7 @@
 # git-lex-kit-ravel
 
-The [ravel](https://github.com/repolex-ai/ravel) transcript-graph engine's
-git-lex kit. Opt-in: `git lex kit-add repolex-ai/git-lex-kit-ravel`.
+The [ravel](https://github.com/subtexture-org/ravel) transcript-graph engine's
+git-lex kit. Opt-in: `git lex kit-add subtexture-org/git-lex-kit-ravel`.
 
 What a soul gets:
 
