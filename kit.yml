@@ -1,0 +1,25 @@
+# git-lex kit configuration
+# Ravel kit — the transcript-graph engine's kit. Opt-in add-on (like pool and
+# copia): a soul installs it (`git lex kit-add subtexture-org/git-lex-kit-ravel`)
+# and gets the ravel ontology installed to .lex/ontology/ravel/. Transcript
+# backup is raveld's job (2026-09-22): one daemon per machine mirrors every
+# registered soul's session .jsonl into .ravel/_ignore/transcripts/<dialect>/
+# (the machine-local _ignore/ pocket, gitignored — transcripts are too big for
+# GitHub; the mirror is the local backup out of the harness's deletable folder)
+# and ingests it into the .ravel/_ignore/oxigraph transcript graph, every 30
+# seconds. The kit ships NO hook. Everything in .ravel/ OUTSIDE _ignore/ is
+# committable by the pocket law (goodlux, 2026-08-05).
+#
+# Ontology source of truth is the RAVEL APP REPO (subtexture-org/ravel,
+# ontology/ravel/ravel.ttl) — published here via subtexture/tools/
+# ontology-publish. Do not edit ontology/ravel/ravel.ttl in this repo.
+scope: optional
+
+name: ravel
+
+# NO folder installation: every ravel class is graph-only (no git-lex:foldered
+# flag anywhere in ravel.ttl) — instances live in .ravel/_ignore/oxigraph,
+# never as authored markdown. kit-add scaffolds ZERO folders in the soul corpus.
+install folders: false
+
+init_prompts: []
